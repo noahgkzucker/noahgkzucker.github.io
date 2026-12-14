@@ -761,6 +761,10 @@ html.is-auto-scrolling a[href] {
   transform: translateY(0.04em);
 }
 
+.meta-link > .fa-video {
+  transform: none;
+}
+
 .meta-external-arrow,
 .sidebar-external-arrow {
   position: absolute;
